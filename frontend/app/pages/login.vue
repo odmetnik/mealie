@@ -56,10 +56,11 @@
           dark
         >
           <v-toolbar-title class="text-h4 text-center">
-            Mealie
+            Ninina kuharica
           </v-toolbar-title>
         </v-toolbar>
         <AppLogo :size="100" />
+        <p class="text-center mt-3 mb-2 px-4">Zdravo, fino i zasitno · Zbirka prikupljenih i organiziranih recepata</p>
         <v-card-title class="text-h5 justify-center pb-3">
           {{ $t('user.sign-in') }}
         </v-card-title>
@@ -449,7 +450,7 @@ function alertOnError(error: any) {
 }
 
 .bg-off-white {
-  background: #f5f8fa;
+  background: #f7f2e9;
 }
 
 .absolute {
