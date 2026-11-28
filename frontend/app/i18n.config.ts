@@ -91,7 +91,7 @@ const datetimeFormats = {
 export default defineI18nConfig(() => {
   return {
     legacy: false,
-    locale: "en-US",
+    locale: "hr-HR",
     availableLocales: Object.keys(datetimeFormats),
     datetimeFormats: datetimeFormats as any,
     fallbackLocale: "en-US",
