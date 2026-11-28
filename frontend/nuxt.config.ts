@@ -30,14 +30,14 @@ export default defineNuxtConfig({
     baseURL: process.env.SUB_PATH || "/",
 
     head: {
-      title: "Mealie",
+      title: "Ninina kuharica",
       meta: [
         { property: "og:type", content: "website" },
-        { property: "og:title", content: "Mealie" },
-        { property: "og:site_name", content: "Mealie" },
+        { property: "og:title", content: "Ninina kuharica" },
+        { property: "og:site_name", content: "Ninina kuharica" },
         {
           property: "og:description",
-          content: "Mealie is a recipe management app for your kitchen.",
+          content: "Zbirka prikupljenih, odabranih i organiziranih recepata.",
         },
         {
           property: "og:image",
@@ -48,7 +48,7 @@ export default defineNuxtConfig({
         { name: "viewport", content: "width=device-width, initial-scale=1" },
         {
           name: "description",
-          content: "Mealie is a recipe management app for your kitchen.",
+          content: "Zbirka prikupljenih, odabranih i organiziranih recepata.",
         },
       ],
       script: [
@@ -87,9 +87,9 @@ export default defineNuxtConfig({
       useDark: Boolean(process.env.THEME_USE_DARK) || false,
       themes: {
         dark: {
-          primary: process.env.THEME_DARK_PRIMARY || "#E58325",
-          accent: process.env.THEME_DARK_ACCENT || "#007A99",
-          secondary: process.env.THEME_DARK_SECONDARY || "#973542",
+          primary: process.env.THEME_DARK_PRIMARY || "#D6B780",
+          accent: process.env.THEME_DARK_ACCENT || "#A9C3AA",
+          secondary: process.env.THEME_DARK_SECONDARY || "#819C87",
           success: process.env.THEME_DARK_SUCCESS || "#43A047",
           info: process.env.THEME_DARK_INFO || "#1976d2",
           warning: process.env.THEME_DARK_WARNING || "#FF6D00",
@@ -97,9 +97,9 @@ export default defineNuxtConfig({
           background: "#1E1E1E",
         },
         light: {
-          primary: process.env.THEME_LIGHT_PRIMARY || "#E58325",
-          accent: process.env.THEME_LIGHT_ACCENT || "#007A99",
-          secondary: process.env.THEME_LIGHT_SECONDARY || "#973542",
+          primary: process.env.THEME_LIGHT_PRIMARY || "#264638",
+          accent: process.env.THEME_LIGHT_ACCENT || "#876A36",
+          secondary: process.env.THEME_LIGHT_SECONDARY || "#876A36",
           success: process.env.THEME_LIGHT_SUCCESS || "#43A047",
           info: process.env.THEME_LIGHT_INFO || "#1976d2",
           warning: process.env.THEME_LIGHT_WARNING || "#FF6D00",
@@ -215,11 +215,11 @@ export default defineNuxtConfig({
     strategy: "no_prefix",
     lazy: true,
     langDir: "./../app/lang/locales", // note: we need to up one ../ because the default root of lang dir is the /frontend/i18n, which can not be configured
-    defaultLocale: "en-US",
+    defaultLocale: "hr-HR",
     detectBrowserLanguage: {
       useCookie: true,
       alwaysRedirect: true,
-      fallbackLocale: "en-US",
+      fallbackLocale: "hr-HR",
     },
     compilation: {
       strictMessage: false,
