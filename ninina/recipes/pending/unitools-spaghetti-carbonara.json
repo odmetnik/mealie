@@ -1,0 +1,106 @@
+{
+  "id": "unitools:spaghetti-carbonara",
+  "name": "Špageti carbonara",
+  "nativeName": "Spaghetti alla carbonara",
+  "language": "hr-HR",
+  "summary": "Tjestenina s guancialeom, jajima, pecorinom i paprom, bez vrhnja.",
+  "category": "Tjestenine i rižota",
+  "country": "IT",
+  "servings": 2,
+  "prepMinutes": 10,
+  "cookMinutes": 15,
+  "ingredients": [
+    {
+      "name": "Špageti",
+      "quantity": 200,
+      "unit": "g",
+      "note": null
+    },
+    {
+      "name": "Guanciale",
+      "quantity": 100,
+      "unit": "g",
+      "note": "Narezati na kratke trakice; može i panceta."
+    },
+    {
+      "name": "Žumanjci",
+      "quantity": 3,
+      "unit": "komad",
+      "note": null
+    },
+    {
+      "name": "Cijelo jaje",
+      "quantity": 1,
+      "unit": "komad",
+      "note": null
+    },
+    {
+      "name": "Pecorino romano",
+      "quantity": 60,
+      "unit": "g",
+      "note": "Sitno nariban."
+    },
+    {
+      "name": "Crni papar",
+      "quantity": 1,
+      "unit": "čajna žličica",
+      "note": "Grubo mljeven."
+    },
+    {
+      "name": "Sol za vodu",
+      "quantity": null,
+      "unit": "po ukusu",
+      "note": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "U velikom loncu zakuhajte vodu i dobro je posolite. To je jedina dodana sol u jelu jer su sir i guanciale već slani.",
+      "minutes": 8
+    },
+    {
+      "text": "Stavite guanciale u hladnu tavu i zagrijavajte na srednje jakoj vatri. Masnoća se treba postupno otopiti, a komadići postati zlatni i hrskavi na rubovima za 6–8 minuta.",
+      "minutes": 8
+    },
+    {
+      "text": "Dok se masnoća topi, umutite žumanjke, cijelo jaje, naribani pecorino i papar u gustu smjesu. Ostavite je na sobnoj temperaturi kako se ne bi zgrušala pri dodiru s vrućom tjesteninom.",
+      "minutes": 3
+    },
+    {
+      "text": "Kuhajte špagete minutu kraće nego što piše na pakiranju. Prije cijeđenja sačuvajte šalicu vode od kuhanja, potrebnu za povezivanje umaka.",
+      "minutes": 9
+    },
+    {
+      "text": "Maknite tavu s vatre, dodajte tjesteninu i promiješajte s masnoćom. Ostavite tavu da se hladi 20 sekundi; treba biti topla, a ne vruća.",
+      "minutes": 1
+    },
+    {
+      "text": "Ulijte smjesu jaja i energično miješajte, dodajući vodu od kuhanja žlicu po žlicu dok umak ne postane sjajan i obloži svaki špaget. Poslužite odmah.",
+      "minutes": 2
+    }
+  ],
+  "nutritionPerServing": {
+    "calories": 690,
+    "protein": 32,
+    "fat": 34,
+    "carbs": 62
+  },
+  "source": {
+    "name": "UniTools — theunitools.com",
+    "url": "https://theunitools.com/en/data",
+    "version": "2.0.0",
+    "license": "CC BY-SA 4.0",
+    "changes": "Prijevod na hrvatski i prilagodba oznaka mjernih jedinica."
+  },
+  "photo": {
+    "url": "https://theunitools.com/recipes/spaghetti-carbonara.jpg",
+    "author": "Amin",
+    "license": "CC BY-SA 4.0",
+    "verification": "Licenca navedena u izvornom zapisu; dostupnost i podrijetlo slike nisu neovisno provjereni."
+  },
+  "status": "priprema",
+  "pending": [
+    "Provjera fotografije",
+    "Razjašnjenje volumena šalice u izvorniku"
+  ]
+}
