@@ -48,9 +48,9 @@ export default defineNuxtPlugin(async (nuxtApp) => {
         light: {
           dark: false,
           colors: {
-            primary: theme?.lightPrimary ?? "#E58325",
-            accent: theme?.lightAccent ?? "#007A99",
-            secondary: theme?.lightSecondary ?? "#973542",
+            primary: theme?.lightPrimary ?? "#264638",
+            accent: theme?.lightAccent ?? "#876A36",
+            secondary: theme?.lightSecondary ?? "#876A36",
             success: theme?.lightSuccess ?? "#43A047",
             info: theme?.lightInfo ?? "#1976d2",
             warning: theme?.lightWarning ?? "#FF6D00",
@@ -60,15 +60,15 @@ export default defineNuxtPlugin(async (nuxtApp) => {
         dark: {
           dark: true,
           colors: {
-            primary: theme?.darkPrimary ?? "#E58325",
-            accent: theme?.darkAccent ?? "#007A99",
-            secondary: theme?.darkSecondary ?? "#973542",
+            primary: theme?.darkPrimary ?? "#D6B780",
+            accent: theme?.darkAccent ?? "#A9C3AA",
+            secondary: theme?.darkSecondary ?? "#819C87",
             success: theme?.darkSuccess ?? "#43A047",
             info: theme?.darkInfo ?? "#1976d2",
             warning: theme?.darkWarning ?? "#FF6D00",
             error: theme?.darkError ?? "#EF5350",
-            background: "#1E1E1E",
-            surface: "#1E1E1E",
+            background: "#192821",
+            surface: "#192821",
           },
         },
       },
