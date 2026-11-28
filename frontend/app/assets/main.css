@@ -69,3 +69,22 @@ p {
   margin-top: 0;
   margin-bottom: 0;
 }
+
+/* Ninina kuharica — editorial design, shared across existing screens. */
+.v-theme--light.v-application { background: #f7f2e9; }
+.v-theme--light .v-navigation-drawer { background: #fffaf1; }
+.v-theme--dark.v-application, .v-theme--dark .v-navigation-drawer { background-color: #192821 !important; }
+.v-card { border-radius: 16px; }
+.v-card-title, .v-toolbar-title { font-family: Georgia, "Times New Roman", serif; letter-spacing: .015em; }
+.v-btn:not(.v-btn--icon) { letter-spacing: .02em; }
+.v-navigation-drawer .v-list-item { border-radius: 10px; }
+.v-theme--light .v-card { border: 1px solid #e6dcc9; }
+.nina-editorial { margin: 24px auto; width: min(96%, 1200px); padding: clamp(24px, 5vw, 72px); border-radius: 22px; color: #fff5df; background: radial-gradient(ellipse at top right, #46604b, #192e25 68%); border: 1px solid #b69a65; text-align: center; }
+.nina-editorial h1 { font: italic 500 clamp(2.5rem, 6vw, 5rem)/1.1 Georgia, serif; color: #f1d9a5; margin: .4em 0 .2em; }
+.nina-editorial .nina-kicker { font-size: .72rem; letter-spacing: .2em; text-transform: uppercase; }
+.nina-editorial .nina-subtitle { font: italic 1.25rem Georgia, serif; margin-bottom: 1rem; }
+.nina-editorial .nina-rule { width: 76px; height: 1px; background: #d6b780; margin: 1.3rem auto; }
+.nina-editorial .nina-source { font-size: .83rem; line-height: 1.6; color: #f3e5cb; }
+.nina-editorial a { color: inherit; }
+@media (max-width: 600px) { .nina-editorial { margin: 12px auto; border-radius: 14px; } }
+@media print { .nina-editorial { display: none; } }
