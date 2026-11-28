@@ -14,3 +14,10 @@ Salate; Juhe i variva; Piletina i puretina; Mesna jela; Riba i morski plodovi; T
 
 ## Uvoz
 Prvo pripremiti hrvatske zapise sa sastojcima, koracima i izvorima, zatim provjeriti duplikate i uvesti probnu skupinu putem autentificiranog Mealie API-ja. Izvorne kategorije mapirati na hrvatske. Ne objavljivati neprevedene zapise kao hrvatske. Prije masovnog uvoza provjeriti očuvanje kategorija i izvora u stvarnoj instanci.
+
+## Obvezni standard objave
+- Jezik: hrvatski (hr-HR) za naziv, opis, sastojke, korake, napomene i kategorije. Izvorni naziv i autorstvo mogu ostati u izvorniku.
+- Mjere: g, dag, kg, ml, dl, l, čajna žličica (5 ml), jušna žlica (15 ml), komad; temperatura u °C, trajanje u minutama ili satima. Volumenske mjere ne pretvarati u masu bez podatka o gustoći konkretne namirnice. Razlikovati američke i metričke šalice. Ne pretvarati neodređene količine poput „po ukusu” u izmišljene brojeve. Kod nejasne mjere zadržati izvor u napomeni i zatražiti uredničku provjeru prije objave.
+- Svaki objavljeni recept mora imati odgovarajuću fotografiju gotovog jela, provjerenu licencu slike i pripis autorstva, ili jasno označenu generiranu ilustraciju recepta. Ne koristiti fotografiju drugog jela kao zamjenu. Bez slike recept ostaje u pripremi.
+- Za svaki recept čuvati izvor, licencu, podatke o autoru ako su dostupni, napomenu o prijevodu/prilagodbi te zasebno podrijetlo fotografije.
+- Prije objave provjeriti podudarnost slike, naziva, sastojaka i koraka, količine, porcije, temperaturne pretvorbe i duplikate. Ne izmišljati nutritivne podatke.
