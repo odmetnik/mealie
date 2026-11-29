@@ -28,6 +28,8 @@ jobs:
           assert len(rows) >= 3000, "Collection below target"
           print("Recipe count:", len(rows))
           PY
+      - name: Test statistics before building
+        run: python3 -m unittest discover -s ninina -p test_preview_statistics.py -v
       - name: Build HTML and PWA
         run: |
           python3 -m py_compile ninina/build_private_preview.py ninina/build_pwa.py
@@ -63,7 +65,10 @@ jobs:
                           subprocess.run(['node', '--check', f.name], check=True)
           for path in (Path('dist/Ninina-kuharica.html'), Path('dist/pwa/index.html')):
               parser = Scripts()
-              parser.feed(path.read_text(encoding='utf-8'))
+              html = path.read_text(encoding='utf-8')
+              assert 'id="stats"' in html, f"Statistics button missing: {path}"
+              assert "$('stats').onclick" in html, f"Statistics handler missing: {path}"
+              parser.feed(html)
               assert parser.count == 1
           manifest = json.loads(Path('dist/pwa/manifest.webmanifest').read_text())
           for icon in manifest['icons']:
