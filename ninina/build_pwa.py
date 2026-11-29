@@ -39,7 +39,7 @@ def main():
 const files=['./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(cache).then(c=>c.addAll(files))));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith(prefix)&&k!==cache).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
-self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||new URL(e.request.url).origin!==self.location.origin)return;if(e.request.mode==='navigate'&&e.request.url.startsWith(self.registration.scope)){e.respondWith(caches.open(cache).then(c=>c.match('./index.html')).then(r=>r||fetch(e.request)));return}if(files.some(f=>new URL(f,self.registration.scope).href===e.request.url))e.respondWith(caches.open(cache).then(c=>c.match(e.request)).then(r=>r||fetch(e.request)))});
+self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||new URL(e.request.url).origin!==self.location.origin)return;if(e.request.mode==='navigate'&&e.request.url.startsWith(self.registration.scope)){e.respondWith(fetch(new Request(new URL('./index.html',self.registration.scope),{cache:'no-store',credentials:'same-origin'})).then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r}).catch(()=>caches.open(cache).then(c=>c.match('./index.html')).then(r=>r||Response.error())));return}if(files.some(f=>new URL(f,self.registration.scope).href===e.request.url))e.respondWith(caches.open(cache).then(c=>c.match(e.request)).then(r=>r||fetch(e.request)))});
 """.replace("VERSION",version)
     (a.output/"sw.js").write_text(sw,encoding="utf-8")
     print(f"PWA: {len(rows)} recepata; {a.output}")
