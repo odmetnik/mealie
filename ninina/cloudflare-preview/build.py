@@ -328,9 +328,11 @@ function chapters() {
     if (!cats.includes(cat)) continue;
     const button = btn('', () => { reset(); $('cat').value = cat; firstPage(); });
     button.className = 'chapter';
-    if (art.has(cat)) {
+    const cover = art.has(cat) ? '/slike/' + art.get(cat) + '.webp'
+      : cat === 'Ostalo' ? byId.get('orc:plws:547967')?.photo : null;
+    if (cover) {
       const img = el('img','');
-      img.src = '/slike/' + art.get(cat) + '.webp';
+      img.src = cover;
       img.alt = '';
       button.append(img);
     }
