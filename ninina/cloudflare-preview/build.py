@@ -59,7 +59,7 @@ js = edit(js, "const cats=", "function filters()", """
 const magazine = [...rows];
 const byId = new Map(rows.map(r => [r.id, r]));
 const cats = [];
-let dbCount = 0, photoCandidates = 0, page = 0, queryRevision = 0, loadState = 'loading';
+let dbCount = 0, photoCandidates = 0, generatedPhotos = 0, page = 0, queryRevision = 0, loadState = 'loading';
 const perPage = 24;
 const number = n => n.toLocaleString('hr-HR');
 const fold = s => s.toLowerCase().normalize('NFD').replace(/\\p{M}/gu, '').replaceAll('đ', 'd');
@@ -108,18 +108,23 @@ async function details(row) {
     portion: Array.isArray(recipe.recipeYield) ? recipe.recipeYield.join(', ') : String(recipe.recipeYield || ''),
     description, author: source?.attribution || '', source: httpsLink(source?.url || recipe.url),
     history: httpsLink(source?.history_url), license: typeof license === 'string' ? license : '',
-    ...photoDetails(photo)
+    ...(!row.photo ? photoDetails(photo) : {})
   });
 }
 async function loadCatalog() {
   try {
     const { recipes } = await request('/api/zbirka');
     if (!Array.isArray(recipes) || !recipes.length) throw Error();
-    for (const [id, name, cat, photo] of recipes) {
-      const row = { id, name, cat, meta: cat, hasPhoto: Boolean(photo) };
+    for (const [id, name, cat, candidate, generated] of recipes) {
+      const row = { id, name, cat, meta: cat };
+      if (generated) {
+        row.photo = '/slike/recepta?id=' + encodeURIComponent(id);
+        row.photoCredit = 'AI ilustracija prema receptu';
+        generatedPhotos++;
+      }
       rows.push(row);
       byId.set(id, row);
-      if (photo) photoCandidates++;
+      if (candidate && !generated) photoCandidates++;
     }
     dbCount = recipes.length;
     loadState = 'ready';
@@ -242,7 +247,8 @@ $('stats').onclick = () => {
   for (const [label, value] of [
     ['Recepti iz baze',dbCount], ['Salate iz magazina',magazine.length],
     ['Ukupno u kuharici',rows.length], ['Kategorije',cats.length],
-    ['Fotografije za provjeru',photoCandidates], ['Recepti iz baze bez fotografije',dbCount - photoCandidates]
+    ['Generirane slike',generatedPhotos], ['Fotografije za provjeru',photoCandidates],
+    ['Recepti iz baze bez prikazane slike',dbCount - generatedPhotos]
   ]) {
     const card = el('article','');
     card.append(el('h2',number(value)),el('p',label));
