@@ -28,3 +28,52 @@ jobs:
           assert len(rows) >= 3000, "Collection below target"
           print("Recipe count:", len(rows))
           PY
+      - name: Build HTML and PWA
+        run: |
+          python3 -m py_compile ninina/build_private_preview.py ninina/build_pwa.py
+          mkdir -p dist
+          python3 ninina/build_private_preview.py ninina/ninina_mealie_pending.json dist/Ninina-kuharica.html
+          python3 ninina/build_pwa.py ninina/ninina_mealie_pending.json dist/pwa
+      - name: Check generated JavaScript and manifest
+        run: |
+          python3 - <<'PY'
+          from html.parser import HTMLParser
+          from pathlib import Path
+          import json
+          import subprocess
+          import tempfile
+          class Scripts(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.kind = None
+                  self.count = 0
+              def handle_starttag(self, tag, attrs):
+                  if tag == 'script':
+                      self.kind = dict(attrs).get('type', 'javascript')
+              def handle_endtag(self, tag):
+                  if tag == 'script':
+                      self.kind = None
+              def handle_data(self, data):
+                  if self.kind == 'application/json':
+                      assert len(json.loads(data)) >= 3000
+                      self.count += 1
+                  elif self.kind == 'javascript':
+                      with tempfile.NamedTemporaryFile(suffix='.js') as f:
+                          Path(f.name).write_text(data, encoding='utf-8')
+                          subprocess.run(['node', '--check', f.name], check=True)
+          for path in (Path('dist/Ninina-kuharica.html'), Path('dist/pwa/index.html')):
+              parser = Scripts()
+              parser.feed(path.read_text(encoding='utf-8'))
+              assert parser.count == 1
+          manifest = json.loads(Path('dist/pwa/manifest.webmanifest').read_text())
+          for icon in manifest['icons']:
+              assert (Path('dist/pwa') / icon['src']).is_file()
+          PY
+          node --check dist/pwa/sw.js
+      - name: Store build for testing
+        uses: actions/upload-artifact@v4
+        with:
+          name: ninina-kuharica-test
+          path: dist/
+          retention-days: 7
+          if-no-files-found: error
