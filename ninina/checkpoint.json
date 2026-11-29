@@ -1,0 +1,8 @@
+{
+  "source_blob": "9df1b10f02865c107b179c9561f4e22b6d2b23ca",
+  "total": 3514,
+  "exact_content_duplicates": [],
+  "flagged_records": [],
+  "method": "Exact normalized title, sorted ingredients and ordered instructions; imperial-unit heuristic only. Not a translation or license verification.",
+  "next": "Review flagged records and exact duplicates against originals; then manual batch review."
+}
