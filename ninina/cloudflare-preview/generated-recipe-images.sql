@@ -1,0 +1,5 @@
+CREATE TABLE IF NOT EXISTS generated_recipe_images (
+  recipe_id TEXT NOT NULL PRIMARY KEY REFERENCES recipes(source_id) ON DELETE CASCADE,
+  webp_base64 TEXT NOT NULL,
+  created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
