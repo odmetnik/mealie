@@ -1,0 +1,30 @@
+name: Ninina kuharica - provjera zbirke
+on:
+  push:
+    branches: [ninina-kuharica]
+    paths:
+      - 'ninina/**'
+      - '.github/workflows/ninina-validation.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    if: github.ref == 'refs/heads/ninina-kuharica'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate Croatian recipe collection
+        run: |
+          python3 -m py_compile ninina/validate_staging.py
+          python3 ninina/validate_staging.py ninina/ninina_mealie_pending.json
+      - name: Verify minimum collection size
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          rows = json.loads(Path("ninina/ninina_mealie_pending.json").read_text(encoding="utf-8"))
+          assert len(rows) >= 3000, "Collection below target"
+          print("Recipe count:", len(rows))
+          PY
