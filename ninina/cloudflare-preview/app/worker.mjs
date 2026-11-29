@@ -106,10 +106,22 @@ export default {
     }
 
     try {
+      if (pathname === '/slike/recepta') {
+        const id = searchParams.get('id') ?? ''
+        if (!id || id.length > 240) return json({ error: 'Nedostaje ID recepta.' }, 400)
+        const row = await env.RECIPES.prepare(
+          'SELECT webp_base64 FROM generated_recipe_images WHERE recipe_id = ?'
+        ).bind(id).first()
+        if (!row) return json({ error: 'Slika nije pronađena.' }, 404)
+        return send(Uint8Array.from(atob(row.webp_base64), char => char.charCodeAt(0)), 'image/webp')
+      }
       if (pathname === '/api/zbirka') {
         const result = await env.RECIPES.prepare(
-          `SELECT source_id, name, ${category} AS category, CASE WHEN json_valid(photo_json) THEN json_type(photo_json) = 'object' ELSE 0 END AS photo_candidate
-            FROM recipes ORDER BY source_id`
+          `SELECT source_id, name, ${category} AS category,
+            CASE WHEN json_valid(photo_json) THEN json_type(photo_json) = 'object' ELSE 0 END AS photo_candidate,
+            g.recipe_id IS NOT NULL AS generated_image
+            FROM recipes LEFT JOIN generated_recipe_images g ON g.recipe_id = recipes.source_id
+            ORDER BY source_id`
         ).raw()
         return json({ recipes: result })
       }
