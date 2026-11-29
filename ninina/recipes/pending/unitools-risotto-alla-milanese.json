@@ -1,0 +1,113 @@
+{
+  "id": "unitools:risotto-alla-milanese",
+  "name": "Milanski rižoto",
+  "nativeName": "Risotto alla milanese",
+  "language": "hr-HR",
+  "summary": "Rižoto sa šafranom i temeljcem, kremast zahvaljujući škrobu koji riža otpušta gotovo neprestanim miješanjem.",
+  "category": "Tjestenine i rižota",
+  "sourceCategory": "main",
+  "country": "IT",
+  "servings": 4,
+  "prepMinutes": 10,
+  "cookMinutes": 25,
+  "ingredients": [
+    {
+      "name": "Riža Carnaroli",
+      "quantity": 320,
+      "unit": "g",
+      "note": null
+    },
+    {
+      "name": "Temeljac",
+      "quantity": 1.2,
+      "unit": "l",
+      "note": "Održavati vrućim."
+    },
+    {
+      "name": "Luk",
+      "quantity": 1,
+      "unit": "komad",
+      "note": "Sitno nasjeckati."
+    },
+    {
+      "name": "Suho bijelo vino",
+      "quantity": 120,
+      "unit": "ml",
+      "note": null
+    },
+    {
+      "name": "Maslac",
+      "quantity": 80,
+      "unit": "g",
+      "note": "Hladan."
+    },
+    {
+      "name": "Parmezan",
+      "quantity": 80,
+      "unit": "g",
+      "note": "Nariban."
+    },
+    {
+      "name": "Šafran",
+      "quantity": 1,
+      "unit": "prstohvat",
+      "note": null
+    },
+    {
+      "name": "Sol",
+      "quantity": null,
+      "unit": "po ukusu",
+      "note": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Šafran prelijte kutlačom vrućeg temeljca i ostavite da odstoji. Ostatak temeljca održavajte na laganom vrenju jer hladan temeljac prekida kuhanje.",
+      "minutes": 2
+    },
+    {
+      "text": "Otopite polovinu maslaca i pirjajte luk na laganoj vatri oko osam minuta, dok ne omekša i postane proziran, bez rumenjenja.",
+      "minutes": 8
+    },
+    {
+      "text": "Dodajte rižu i miješajte oko dvije minute dok zrna na rubovima ne postanu prozirna, a u sredini mliječnobijela. Ovaj postupak prženja pomaže očuvati oblik zrna.",
+      "minutes": 2
+    },
+    {
+      "text": "Ulijte vino i pustite da ispari dok miris alkohola ne nestane.",
+      "minutes": 2
+    },
+    {
+      "text": "Dodajte temeljac kutlaču po kutlaču uz miješanje. Prije svakog dodavanja pričekajte da riža gotovo upije prethodnu količinu. Kuhajte tako oko 18 minuta, dok zrna izvana ne omekšaju, a u sredini ostanu blago čvrsta.",
+      "minutes": 18
+    },
+    {
+      "text": "Umiješajte šafran s temeljcem, maknite s vatre i energično umiješajte preostali hladni maslac i parmezan, snažno protresajući tavu. Rižoto se treba polako razlijevati po tanjuru.",
+      "minutes": 2
+    }
+  ],
+  "nutritionPerServing": {
+    "calories": 560,
+    "protein": 15,
+    "fat": 22,
+    "carbs": 71
+  },
+  "source": {
+    "name": "UniTools — theunitools.com",
+    "url": "https://theunitools.com/en/data",
+    "version": "2.0.0",
+    "license": "CC BY-SA 4.0",
+    "changes": "Prijevod na hrvatski i prilagodba mjernih jedinica."
+  },
+  "photo": {
+    "url": "https://theunitools.com/recipes/risotto-alla-milanese.jpg",
+    "author": "Tamorlan",
+    "license": "CC BY-SA 3.0",
+    "verification": "Podaci iz izvornog zapisa; neovisna provjera predstoji."
+  },
+  "status": "priprema",
+  "pending": [
+    "Provjera fotografije",
+    "Provjera vegetarijanske oznake ovisno o temeljcu i sirilu u siru"
+  ]
+}
