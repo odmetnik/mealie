@@ -68,6 +68,16 @@ jobs:
               html = path.read_text(encoding='utf-8')
               assert 'id="stats"' in html, f"Statistics button missing: {path}"
               assert "$('stats').onclick" in html, f"Statistics handler missing: {path}"
+              assert 'by Željko Kušter' in html, f"Author credit missing: {path}"
+              assert 'class="phoenix-credit"' in html
+              assert 'id="collectionVersion"' in html
+              import base64
+              import re
+              logo = re.search(r'<img src="data:image/webp;base64,([^"]+)" alt="Phoenix art"', html)
+              assert logo, f"Embedded logo missing: {path}"
+              raw = base64.b64decode(logo.group(1), validate=True)
+              assert raw[:4] == b'RIFF' and raw[8:12] == b'WEBP'
+              assert int.from_bytes(raw[4:8], 'little') + 8 == len(raw)
               parser.feed(html)
               assert parser.count == 1
           manifest = json.loads(Path('dist/pwa/manifest.webmanifest').read_text())
