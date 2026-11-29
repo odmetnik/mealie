@@ -24,7 +24,8 @@ def build(rows):
 <script type="application/json" id="data">""" + data + """</script><script>
 const rows=JSON.parse(document.getElementById('data').textContent), $=id=>document.getElementById(id);
 const arr=x=>Array.isArray(x)?x:x?[x]:[], norm=x=>String(x??'').toLocaleLowerCase('hr');
-const categories=r=>arr(r.recipeCategory).map(String);
+const categoryAliases={'Glavno jelo':'Glavna jela','Juha':'Juhe i variva','Međuobrok':'Međuobroci','Salata':'Salate','Umak':'Umaci','Desert':'Deserti','Prilog':'Prilozi','Napitak':'Napitci'};
+const categories=r=>[...new Set(arr(r.recipeCategory).map(x=>{const c=String(x).trim();return Object.prototype.hasOwnProperty.call(categoryAliases,c)?categoryAliases[c]:c}).filter(Boolean))];
 const el=(tag,text)=>{const n=document.createElement(tag);n.textContent=text;return n};
 for(const c of [...new Set(rows.flatMap(x=>categories(x.recipe)))].sort((a,b)=>a.localeCompare(b,'hr'))){const o=el('option',c);o.value=c;$('cat').append(o)}
 let page=0;const size=24;
