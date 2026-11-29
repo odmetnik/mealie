@@ -1,0 +1,33 @@
+"""Build a private, offline HTML preview of the Croatian staging collection."""
+import argparse
+import json
+from pathlib import Path
+
+def build(rows):
+    data = json.dumps([{"id": r["source_id"], "recipe": r["recipe"]} for r in rows], ensure_ascii=False).replace("<", "\\u003c")
+    return """<!doctype html><html lang="hr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ninina kuharica – pregled zbirke</title>
+<style>body{margin:0;background:#f7f2e9;color:#192e25;font:17px system-ui}header,main{max-width:1100px;margin:auto;padding:24px}h1,h2{font-family:Georgia,serif}h1{font-size:clamp(36px,7vw,70px);margin:0}input,select,button{font:inherit;padding:12px;border:1px solid #876a36;border-radius:8px;background:white;color:inherit}input{width:min(90%,550px)}#cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin:20px 0}article{background:white;padding:20px;border:1px solid #d6b780;border-radius:12px}dialog{max-width:min(700px,85vw);max-height:85vh;overflow:auto;border:1px solid #876a36;border-radius:12px}li{margin:8px 0}</style>
+<header><p>PRIVATNI RADNI PREGLED · NEPROVJERENA ZBIRKA</p><h1>Ninina kuharica</h1><p>Zdravo, fino i zasitno</p></header><main><input id="q" placeholder="Pretraži naziv ili sastojak" aria-label="Pretraži recepte"><select id="cat" aria-label="Kategorija"><option value="">Sve kategorije</option></select><p id="count"></p><div id="cards"></div><button id="prev">Prethodna</button> <button id="next">Sljedeća</button><dialog id="detail"><button id="close">Zatvori</button><div id="body"></div></dialog></main>
+<script type="application/json" id="data">""" + data + """</script><script>
+const rows=JSON.parse(document.getElementById('data').textContent), $=id=>document.getElementById(id);
+const arr=x=>Array.isArray(x)?x:x?[x]:[], norm=x=>String(x??'').toLocaleLowerCase('hr');
+const categories=r=>arr(r.recipeCategory).map(String);
+const el=(tag,text)=>{const n=document.createElement(tag);n.textContent=text;return n};
+for(const c of [...new Set(rows.flatMap(x=>categories(x.recipe)))].sort((a,b)=>a.localeCompare(b,'hr'))){const o=el('option',c);o.value=c;$('cat').append(o)}
+let page=0;const size=24;
+function show(r){const b=$('body');b.replaceChildren(el('h2',r.name),el('h3','Sastojci'));const ul=el('ul','');for(const i of arr(r.recipeIngredient))ul.append(el('li',typeof i==='string'?i:i.text??JSON.stringify(i)));b.append(ul,el('h3','Priprema'));const ol=el('ol','');for(const i of arr(r.recipeInstructions))ol.append(el('li',typeof i==='string'?i:i.text??JSON.stringify(i)));b.append(ol,el('p',r.description??''));$('detail').showModal()}
+function render(){const q=norm($('q').value).trim(),c=$('cat').value;const found=rows.filter(({recipe:r})=>(!c||categories(r).includes(c))&&norm(r.name+' '+arr(r.recipeIngredient).join(' ')).includes(q));page=Math.max(0,Math.min(page,Math.ceil(found.length/size)-1));$('count').textContent=found.length+' recepata · stranica '+(page+1)+' / '+Math.max(1,Math.ceil(found.length/size));$('cards').replaceChildren();for(const {recipe:r} of found.slice(page*size,(page+1)*size)){const a=el('article',''),b=el('button','Otvori recept');b.onclick=()=>show(r);a.append(el('h2',r.name),el('p',categories(r).join(' · ')),b);$('cards').append(a)}$('prev').disabled=page===0;$('next').disabled=(page+1)*size>=found.length}
+$('q').oninput=$('cat').onchange=()=>{page=0;render()};$('prev').onclick=()=>{page--;render()};$('next').onclick=()=>{page++;render()};$('close').onclick=()=>$('detail').close();render();
+</script></html>"""
+
+def main():
+    p=argparse.ArgumentParser()
+    p.add_argument("source", type=Path)
+    p.add_argument("output", type=Path)
+    a=p.parse_args()
+    rows=json.loads(a.source.read_text(encoding="utf-8"))
+    a.output.write_text(build(rows), encoding="utf-8")
+    print(f"Privatni pregled: {len(rows)} recepata; {a.output}")
+
+if __name__=="__main__":
+    main()
