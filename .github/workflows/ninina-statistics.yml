@@ -1,0 +1,27 @@
+name: Ninina kuharica - statistics
+on:
+  push:
+    branches: [ninina-kuharica]
+    paths:
+      - 'ninina/build_private_preview.py'
+      - 'ninina/test_preview_statistics.py'
+      - '.github/workflows/ninina-statistics.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  statistics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Run statistics regression
+        run: |
+          node --version
+          python -m unittest discover -s ninina -p test_preview_statistics.py -v
