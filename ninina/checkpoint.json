@@ -4,7 +4,7 @@
   "exact_content_duplicates": [],
   "flagged_records": [],
   "method": "Exact normalized title, sorted ingredients and ordered instructions; imperial-unit heuristic only. Not a translation or license verification.",
-  "next": "Verify UI uses generated images rather than quarantined external candidates; do not repeat provenance metadata audit for unchanged source blob.",
+  "next": "Apply guarded ingredient copyedit manifest to corpus build, then continue manual review; independent source verification pending.",
   "provenance_audit": {
     "source_blob": "9df1b10f02865c107b179c9561f4e22b6d2b23ca",
     "records": 3514,
@@ -450,5 +450,12 @@
       "unitools:bolani"
     ],
     "scope": "Metadata presence only; not independent verification of rights."
+  },
+  "ingredient_copyedit": {
+    "manifest": "ninina/ingredient-copyedit-batch-001.json",
+    "records": 3,
+    "applied_to_corpus": 0,
+    "source_blob": "9df1b10f02865c107b179c9561f4e22b6d2b23ca",
+    "tests": "IDs present, unique; ingredient counts unchanged; JSON roundtrip"
   }
 }
