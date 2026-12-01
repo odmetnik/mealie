@@ -1,0 +1,72 @@
+{
+  "source_blob": "9df1b10f02865c107b179c9561f4e22b6d2b23ca",
+  "scope": "Croatian ingredient copyediting; standard tablespoon = 15 ml; original quantities preserved; not independently source-verified; not yet applied to runtime corpus",
+  "entries": [
+    {
+      "source_id": "orc:plwb:10140",
+      "original_ingredients": [
+        "200 g dugozrnata riža 2 vrećice po 100 g (1 vrećica po osobi)",
+        "500 ml temeljac",
+        "po ukusu biljno ulje toliko da prekrije dno tave"
+      ],
+      "replacement_ingredients": [
+        "200 g dugozrnate riže (2 vrećice po 100 g)",
+        "500 ml temeljca",
+        "biljno ulje, toliko da prekrije dno tave"
+      ],
+      "status": "ingredient_copyedit_only",
+      "source_url": "https://pl.wikibooks.org/wiki/Ksi%C4%85%C5%BCka_kucharska/Sma%C5%BCony_ry%C5%BC",
+      "license": "CC-BY-SA-4.0"
+    },
+    {
+      "source_id": "orc:plwb:10326",
+      "original_ingredients": [
+        "1 kom. zelena salata glavica",
+        "150 g sir za salamuru ili feta",
+        "250 g grožđe",
+        "2 jušna žlica ribiz očišćen od peteljki",
+        "1 jušna žlica peršin nasjeckan",
+        "po ukusu vinaigrette",
+        "po ukusu sol"
+      ],
+      "replacement_ingredients": [
+        "1 glavica zelene salate",
+        "150 g sira u salamuri ili fete",
+        "250 g grožđa",
+        "30 ml ribiza, očišćenog od peteljki",
+        "15 ml nasjeckanog peršina",
+        "vinaigrette po ukusu",
+        "sol po ukusu"
+      ],
+      "status": "ingredient_copyedit_only",
+      "source_url": "https://pl.wikibooks.org/wiki/Ksi%C4%85%C5%BCka_kucharska/Sa%C5%82atka_winogronowo-porzeczkowa",
+      "license": "CC-BY-SA-4.0"
+    },
+    {
+      "source_id": "orc:plwb:10335",
+      "original_ingredients": [
+        "200 g kokosovo brašno 100 g za kremu, 100 g za posipanje odozgo",
+        "1 l mlijeko 250 ml za kuhanje, 750 ml za miješanje s brašnom i žumanjcima",
+        "3 jušna žlica pšenično brašno",
+        "3 jušna žlica krumpirov škrob",
+        "3 kom. žumanjak",
+        "16 g vanilin šećer",
+        "300 g maslac ili margarin",
+        "360 g krekeri"
+      ],
+      "replacement_ingredients": [
+        "200 g kokosova brašna (100 g za kremu, 100 g za posipanje)",
+        "1 l mlijeka (250 ml za kuhanje, 750 ml za miješanje s brašnom i žumanjcima)",
+        "45 ml pšeničnog brašna",
+        "45 ml krumpirova škroba",
+        "3 žumanjka",
+        "16 g vanilin šećera",
+        "300 g maslaca ili margarina",
+        "360 g krekera"
+      ],
+      "status": "ingredient_copyedit_only",
+      "source_url": "https://pl.wikibooks.org/wiki/Ksi%C4%85%C5%BCka_kucharska/Raffaello",
+      "license": "CC-BY-SA-4.0"
+    }
+  ]
+}
