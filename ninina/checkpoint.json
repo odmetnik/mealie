@@ -4,7 +4,7 @@
   "exact_content_duplicates": [],
   "flagged_records": [],
   "method": "Exact normalized title, sorted ingredients and ordered instructions; imperial-unit heuristic only. Not a translation or license verification.",
-  "next": "Continue content review; verify expanded overlay CI and range handling in serving scaler; independent source verification pending.",
+  "next": "Continue content review and verify range handling in serving scaler; independent source verification pending.",
   "provenance_audit": {
     "source_blob": "9df1b10f02865c107b179c9561f4e22b6d2b23ca",
     "records": 3514,
@@ -458,24 +458,24 @@
     "source_blob": "9df1b10f02865c107b179c9561f4e22b6d2b23ca",
     "tests": "IDs present, unique; ingredient counts unchanged; JSON roundtrip",
     "build_overlay": {
-      "records": 3,
-      "ingredients": 18,
+      "records": 6,
+      "ingredients": 50,
       "workflow_commit": "beec316ffa16abc0a8aad44342ca1942c2e570a7",
-      "tests": "Exact source ingredient guards and record count passed; GitHub Actions run 47233159744 succeeded, including overlay, HTML/PWA build, JavaScript and manifest checks.",
+      "tests": "GitHub Actions run 47248895512 succeeded, including guarded overlay, collection validation, statistics, HTML/PWA build, JavaScript and manifest checks.",
       "scope": "Private CI HTML/PWA and corrected corpus artifact; original corpus unchanged",
       "ci": {
-        "run_id": 47233159744,
+        "run_id": 47248895512,
         "conclusion": "success",
-        "artifact_id": 15787279175,
+        "artifact_id": 15796975389,
         "artifact_name": "ninina-kuharica-test",
-        "expires_at": "2026-12-11T00:05:36Z"
+        "expires_at": "2026-12-11T02:05:50Z"
       }
     },
     "latest_batch": {
       "records": 3,
       "ingredients": 32,
       "commit": "a8a8bfc8794f48b4e173e1b37655412cfa1dddaa",
-      "tests": "Exact original ingredient guards, unique IDs, unchanged ingredient counts, 3514 records and JSON roundtrip passed. CI pending.",
+      "tests": "Exact original ingredient guards, unique IDs, unchanged ingredient counts, 3514 records and JSON roundtrip passed. GitHub Actions run 47248895512 succeeded: guarded overlay, collection validation, statistics, HTML/PWA build, JavaScript and manifest checks.",
       "limitations": "Ingredient edits only; independent provenance and instructions review pending. Restored explicit ranges from existing ingredient notes."
     }
   }
