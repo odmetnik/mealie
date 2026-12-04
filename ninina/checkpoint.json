@@ -4,7 +4,7 @@
   "exact_content_duplicates": [],
   "flagged_records": [],
   "method": "Exact normalized title, sorted ingredients and ordered instructions; imperial-unit heuristic only. Not a translation or license verification.",
-  "next": "Check private CI result, then continue content review and prepare corrected import; independent source verification pending.",
+  "next": "Continue manual content review and prepare corrected import; independent source verification pending.",
   "provenance_audit": {
     "source_blob": "9df1b10f02865c107b179c9561f4e22b6d2b23ca",
     "records": 3514,
@@ -461,8 +461,15 @@
       "records": 3,
       "ingredients": 18,
       "workflow_commit": "beec316ffa16abc0a8aad44342ca1942c2e570a7",
-      "tests": "Exact source ingredient guards and record count passed against source blob; CI pending",
-      "scope": "Private CI HTML/PWA and corrected corpus artifact; original corpus unchanged"
+      "tests": "Exact source ingredient guards and record count passed; GitHub Actions run 47233159744 succeeded, including overlay, HTML/PWA build, JavaScript and manifest checks.",
+      "scope": "Private CI HTML/PWA and corrected corpus artifact; original corpus unchanged",
+      "ci": {
+        "run_id": 47233159744,
+        "conclusion": "success",
+        "artifact_id": 15787279175,
+        "artifact_name": "ninina-kuharica-test",
+        "expires_at": "2026-12-11T00:05:36Z"
+      }
     }
   }
 }
