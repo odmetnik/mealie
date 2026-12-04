@@ -4,7 +4,7 @@
   "exact_content_duplicates": [],
   "flagged_records": [],
   "method": "Exact normalized title, sorted ingredients and ordered instructions; imperial-unit heuristic only. Not a translation or license verification.",
-  "next": "Continue manual content review and prepare corrected import; independent source verification pending.",
+  "next": "Continue content review; verify expanded overlay CI and range handling in serving scaler; independent source verification pending.",
   "provenance_audit": {
     "source_blob": "9df1b10f02865c107b179c9561f4e22b6d2b23ca",
     "records": 3514,
@@ -453,7 +453,7 @@
   },
   "ingredient_copyedit": {
     "manifest": "ninina/ingredient-copyedit-batch-001.json",
-    "records": 3,
+    "records": 6,
     "applied_to_corpus": 0,
     "source_blob": "9df1b10f02865c107b179c9561f4e22b6d2b23ca",
     "tests": "IDs present, unique; ingredient counts unchanged; JSON roundtrip",
@@ -470,6 +470,13 @@
         "artifact_name": "ninina-kuharica-test",
         "expires_at": "2026-12-11T00:05:36Z"
       }
+    },
+    "latest_batch": {
+      "records": 3,
+      "ingredients": 32,
+      "commit": "a8a8bfc8794f48b4e173e1b37655412cfa1dddaa",
+      "tests": "Exact original ingredient guards, unique IDs, unchanged ingredient counts, 3514 records and JSON roundtrip passed. CI pending.",
+      "limitations": "Ingredient edits only; independent provenance and instructions review pending. Restored explicit ranges from existing ingredient notes."
     }
   }
 }
