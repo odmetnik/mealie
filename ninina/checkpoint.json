@@ -453,24 +453,31 @@
   },
   "ingredient_copyedit": {
     "manifest": "ninina/ingredient-copyedit-batch-001.json",
-    "records": 15,
+    "records": 20,
     "applied_to_corpus": 0,
     "source_blob": "9df1b10f02865c107b179c9561f4e22b6d2b23ca",
     "tests": "IDs present, unique; ingredient counts unchanged; JSON roundtrip",
     "build_overlay": {
-      "records": 15,
-      "ingredients": 112,
+      "records": 20,
+      "ingredients": 162,
       "workflow_commit": "beec316ffa16abc0a8aad44342ca1942c2e570a7",
       "tests": "Guarded overlay checks passed; CI pending.",
       "scope": "Private CI HTML/PWA and corrected corpus artifact; original corpus unchanged"
     },
     "latest_batch": {
       "records": 5,
-      "ingredients": 41,
-      "commit": "25de221e9bbf2d17f12211ca68dc3d951f7ace38",
+      "ingredients": 50,
+      "commit": "d4ed653e4606f896ec2c5786c6f23f73c6bd10fe",
       "tests": "3514 unique source IDs; all overlay original ingredient guards and counts match; JSON roundtrip passed.",
-      "limitations": "Ingredient copyedit only; instructions read, source rights not independently verified. Deferred additional records: 10735 (oil allocation), 11334 (unlisted water), 11404 (raw egg storage), 11552 (short stock cooking time)."
-    }
+      "limitations": "Ingredient copyedit only; rights and original instructions not independently verified. Deferred 13056 (gelatin strength), 13089 (unused almond filling), 13272 (snail preparation safety), 1341 (alcohol and maturation safety), 13612 (missing baking time/temperature)."
+    },
+    "deferred_additional": [
+      "13056",
+      "13089",
+      "13272",
+      "1341",
+      "13612"
+    ]
   },
   "serving_scaler": {
     "commit": "10d570f2e82f66390de87b05d806a470a1d4bad5",
