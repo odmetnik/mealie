@@ -161,6 +161,88 @@
       "status": "ingredient_copyedit_only",
       "source_url": "https://pl.wikibooks.org/wiki/Ksi%C4%85%C5%BCka_kucharska/Kaczka_z_winogronami",
       "license": "CC-BY-SA-4.0"
+    },
+    {
+      "source_id": "orc:plwb:10362",
+      "original_ingredients": [
+        "2 kom. dinja zrela, mala",
+        "300 g maline ili crveni ribiz",
+        "60 ml liker od naranče",
+        "100 g šećer u prahu",
+        "po ukusu limunov sok",
+        "po ukusu bademi slatki"
+      ],
+      "replacement_ingredients": [
+        "2 male zrele dinje",
+        "300 g malina ili crvenog ribiza",
+        "60 ml likera od naranče",
+        "100 g šećera u prahu",
+        "limunov sok po ukusu",
+        "slatki bademi po ukusu"
+      ],
+      "status": "ingredient_copyedit_only",
+      "source_url": "https://pl.wikibooks.org/wiki/Ksi%C4%85%C5%BCka_kucharska/Melon_nadziewany",
+      "license": "CC-BY-SA-4.0"
+    },
+    {
+      "source_id": "orc:plwb:10436",
+      "original_ingredients": [
+        "2 kom. breskve velike",
+        "2 kom. kruške srednje",
+        "1 kom. jabuka",
+        "100 g crveni ogrozd",
+        "1 kom. limun iscijeđeni sok",
+        "125 ml bijelo vino",
+        "1 prstohvat mljeveni đumbir",
+        "1 prstohvat muškatni oraščić",
+        "1 prstohvat šećer u prahu"
+      ],
+      "replacement_ingredients": [
+        "2 velike breskve",
+        "2 srednje kruške",
+        "1 jabuka",
+        "100 g crvenog ogrozda",
+        "sok 1 limuna",
+        "125 ml bijelog vina",
+        "1 prstohvat mljevenog đumbira",
+        "1 prstohvat muškatnog oraščića",
+        "1 prstohvat šećera u prahu"
+      ],
+      "status": "ingredient_copyedit_only",
+      "source_url": "https://pl.wikibooks.org/wiki/Ksi%C4%85%C5%BCka_kucharska/Sa%C5%82atka_pikantna",
+      "license": "CC-BY-SA-4.0"
+    },
+    {
+      "source_id": "orc:plwb:10521",
+      "original_ingredients": [
+        "500 ml mlijeko",
+        "375 ml šećer",
+        "1 jušna žlica maslac i malo za premazivanje posude"
+      ],
+      "replacement_ingredients": [
+        "500 ml mlijeka",
+        "375 ml šećera",
+        "15 ml maslaca i malo za premazivanje posude"
+      ],
+      "status": "ingredient_copyedit_only",
+      "source_url": "https://pl.wikibooks.org/wiki/Ksi%C4%85%C5%BCka_kucharska/Kr%C3%B3wki",
+      "license": "CC-BY-SA-4.0"
+    },
+    {
+      "source_id": "orc:plwb:10522",
+      "original_ingredients": [
+        "80 g napuhana riža 2 paketa",
+        "400 g mliječne karamele ili toffee",
+        "1 jušna žlica maslac"
+      ],
+      "replacement_ingredients": [
+        "80 g napuhane riže (2 paketa)",
+        "400 g mliječnih karamela ili toffee karamela",
+        "15 ml maslaca"
+      ],
+      "status": "ingredient_copyedit_only",
+      "source_url": "https://pl.wikibooks.org/wiki/Ksi%C4%85%C5%BCka_kucharska/Szyszki",
+      "license": "CC-BY-SA-4.0"
     }
   ]
 }
