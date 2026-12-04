@@ -67,6 +67,100 @@
       "status": "ingredient_copyedit_only",
       "source_url": "https://pl.wikibooks.org/wiki/Ksi%C4%85%C5%BCka_kucharska/Raffaello",
       "license": "CC-BY-SA-4.0"
+    },
+    {
+      "source_id": "orc:plwb:10327",
+      "original_ingredients": [
+        "600 g šljive za juhu",
+        "125 ml crno vino pola šalice, za juhu",
+        "100 g šećer za juhu",
+        "po ukusu cimet komadić kore, za juhu",
+        "2.5 kom. klinčići 2–3 komada, za juhu",
+        "po ukusu đumbir za juhu",
+        "1 l voda 4 šalice za juhu (i voda za kuhanje okruglica)",
+        "2 kom. maslačno pecivo staro, za okruglice",
+        "190 ml mlijeko 3/4 šalice, za okruglice",
+        "2 kom. jaje žumanjci i bjelanjci odvojeno, za okruglice",
+        "3.5 jušna žlica pšenično brašno 3–4 jušne žlice, za okruglice",
+        "1 jušna žlica šećer za okruglice",
+        "1 jušna žlica maslac otopljen, za okruglice",
+        "po ukusu grožđice za okruglice",
+        "po ukusu narančina korica naribana, za okruglice",
+        "po ukusu sol za okruglice i za vodu"
+      ],
+      "replacement_ingredients": [
+        "600 g šljiva za juhu",
+        "125 ml crnog vina za juhu",
+        "100 g šećera za juhu",
+        "komadić kore cimeta za juhu",
+        "2–3 klinčića za juhu",
+        "đumbir po ukusu za juhu",
+        "1 l vode za juhu (i dodatna voda za kuhanje okruglica)",
+        "2 stara maslačna peciva za okruglice",
+        "190 ml mlijeka za okruglice",
+        "2 jaja, odvojeni žumanjci i bjelanjci, za okruglice",
+        "45–60 ml pšeničnog brašna za okruglice",
+        "15 ml šećera za okruglice",
+        "15 ml otopljenog maslaca za okruglice",
+        "grožđice po ukusu za okruglice",
+        "naribana narančina korica po ukusu za okruglice",
+        "sol po ukusu za okruglice i vodu"
+      ],
+      "status": "ingredient_copyedit_only",
+      "source_url": "https://pl.wikibooks.org/wiki/Ksi%C4%85%C5%BCka_kucharska/Zupa_%C5%9Bliwkowa_z_bu%C5%82kowymi_kluskami",
+      "license": "CC-BY-SA-4.0"
+    },
+    {
+      "source_id": "orc:plwb:10348",
+      "original_ingredients": [
+        "250 g kuhana šunka",
+        "10 kom. breskve zrele",
+        "1 kom. naranča",
+        "po ukusu biljno ulje",
+        "po ukusu papar",
+        "po ukusu svježi matičnjak listići"
+      ],
+      "replacement_ingredients": [
+        "250 g kuhane šunke",
+        "10 zrelih breskvi",
+        "1 naranča",
+        "biljno ulje po ukusu",
+        "papar po ukusu",
+        "listići svježeg matičnjaka po ukusu"
+      ],
+      "status": "ingredient_copyedit_only",
+      "source_url": "https://pl.wikibooks.org/wiki/Ksi%C4%85%C5%BCka_kucharska/Szasz%C5%82yki_s%C5%82odko-pikantne",
+      "license": "CC-BY-SA-4.0"
+    },
+    {
+      "source_id": "orc:plwb:10349",
+      "original_ingredients": [
+        "1 kom. očišćena patka srednje veličine",
+        "500 g tamno grožđe vrlo zrelo",
+        "3 jušna žlica ulje",
+        "200 ml crno vino 2 čaše",
+        "po ukusu sol",
+        "po ukusu papar",
+        "po ukusu muškatni oraščić",
+        "po ukusu šećer",
+        "1 kom. kocka za juhu",
+        "100 ml voda za otapanje kocke za juhu"
+      ],
+      "replacement_ingredients": [
+        "1 očišćena patka srednje veličine",
+        "500 g vrlo zrelog tamnog grožđa",
+        "45 ml ulja",
+        "200 ml crnog vina",
+        "sol po ukusu",
+        "papar po ukusu",
+        "muškatni oraščić po ukusu",
+        "šećer po ukusu",
+        "1 kocka za juhu",
+        "100 ml vode za otapanje kocke za juhu"
+      ],
+      "status": "ingredient_copyedit_only",
+      "source_url": "https://pl.wikibooks.org/wiki/Ksi%C4%85%C5%BCka_kucharska/Kaczka_z_winogronami",
+      "license": "CC-BY-SA-4.0"
     }
   ]
 }
