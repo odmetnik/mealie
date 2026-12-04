@@ -4,7 +4,7 @@
   "exact_content_duplicates": [],
   "flagged_records": [],
   "method": "Exact normalized title, sorted ingredients and ordered instructions; imperial-unit heuristic only. Not a translation or license verification.",
-  "next": "Continue content review and verify range handling in serving scaler; independent source verification pending.",
+  "next": "Continue content review; verify serving scaler in generated application CI; independent source verification pending.",
   "provenance_audit": {
     "source_blob": "9df1b10f02865c107b179c9561f4e22b6d2b23ca",
     "records": 3514,
@@ -478,5 +478,11 @@
       "tests": "Exact original ingredient guards, unique IDs, unchanged ingredient counts, 3514 records and JSON roundtrip passed. GitHub Actions run 47248895512 succeeded: guarded overlay, collection validation, statistics, HTML/PWA build, JavaScript and manifest checks.",
       "limitations": "Ingredient edits only; independent provenance and instructions review pending. Restored explicit ranges from existing ingredient notes."
     }
+  },
+  "serving_scaler": {
+    "commit": "10d570f2e82f66390de87b05d806a470a1d4bad5",
+    "scope": "Shared preview serving helper; explicit numeric ranges, decimal commas, invalid factor guard",
+    "tests": "8 equivalent JavaScript logic cases passed; generated application and CI not yet verified",
+    "limitations": "Fractions and ambiguous quantities remain unchanged"
   }
 }
