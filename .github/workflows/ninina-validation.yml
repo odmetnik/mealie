@@ -30,12 +30,31 @@ jobs:
           PY
       - name: Test statistics before building
         run: python3 -m unittest discover -s ninina -p test_preview_statistics.py -v
+      - name: Apply guarded ingredient copyedits
+        run: |
+          mkdir -p dist
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          rows = json.loads(Path("ninina/ninina_mealie_pending.json").read_text(encoding="utf-8"))
+          manifest = json.loads(Path("ninina/ingredient-copyedit-batch-001.json").read_text(encoding="utf-8"))
+          for entry in manifest["entries"]:
+              matches = [r for r in rows if r["source_id"] == entry["source_id"]]
+              assert len(matches) == 1, entry["source_id"]
+              recipe = matches[0]["recipe"]
+              assert recipe["recipeIngredient"] == entry["original_ingredients"], entry["source_id"]
+              assert len(entry["original_ingredients"]) == len(entry["replacement_ingredients"])
+              recipe["recipeIngredient"] = entry["replacement_ingredients"]
+          assert len(rows) == 3514
+          Path("dist/corrected-corpus.json").write_text(json.dumps(rows, ensure_ascii=False), encoding="utf-8")
+          PY
+          python3 ninina/validate_staging.py dist/corrected-corpus.json
       - name: Build HTML and PWA
         run: |
           python3 -m py_compile ninina/build_private_preview.py ninina/build_pwa.py
           mkdir -p dist
-          python3 ninina/build_private_preview.py ninina/ninina_mealie_pending.json dist/Ninina-kuharica.html
-          python3 ninina/build_pwa.py ninina/ninina_mealie_pending.json dist/pwa
+          python3 ninina/build_private_preview.py dist/corrected-corpus.json dist/Ninina-kuharica.html
+          python3 ninina/build_pwa.py dist/corrected-corpus.json dist/pwa
       - name: Check generated JavaScript and manifest
         run: |
           python3 - <<'PY'
