@@ -243,6 +243,138 @@
       "status": "ingredient_copyedit_only",
       "source_url": "https://pl.wikibooks.org/wiki/Ksi%C4%85%C5%BCka_kucharska/Szyszki",
       "license": "CC-BY-SA-4.0"
+    },
+    {
+      "source_id": "orc:plwb:11117",
+      "original_ingredients": [
+        "200 g bijela riža 2 vrećice",
+        "250 g mljevena govedina",
+        "4 kom. luk srednje veličine",
+        "1 češanj češnjak",
+        "1 jušna žlica maslinovo ulje",
+        "1 l sok od rajčice",
+        "500 ml povrtni temeljac od povrća ili od povrtne kocke",
+        "2 jušna žlica kiselo vrhnje",
+        "1 čajna žličica mljeveni kim",
+        "1 kom. lovorov list",
+        "po ukusu sol",
+        "po ukusu papar",
+        "po ukusu šećer"
+      ],
+      "replacement_ingredients": [
+        "200 g bijele riže (2 vrećice)",
+        "250 g mljevene govedine",
+        "4 glavice luka srednje veličine",
+        "1 češanj češnjaka",
+        "15 ml maslinova ulja",
+        "1 l soka od rajčice",
+        "500 ml povrtnog temeljca (od povrća ili povrtne kocke)",
+        "30 ml kiselog vrhnja",
+        "5 ml mljevenog kima",
+        "1 lovorov list",
+        "sol po ukusu",
+        "papar po ukusu",
+        "šećer po ukusu"
+      ],
+      "status": "ingredient_copyedit_only",
+      "source_url": "https://pl.wikibooks.org/wiki/Ksi%C4%85%C5%BCka_kucharska/Czerwona_zupa_z_ry%C5%BCem",
+      "license": "CC-BY-SA-4.0"
+    },
+    {
+      "source_id": "orc:plwb:11553",
+      "original_ingredients": [
+        "2 jušna žlica gorki kakao tamni",
+        "2.5 čajna žličica smeđi šećer 2–3 čajne žličice",
+        "1 prstohvat cimet",
+        "1 prstohvat đumbir",
+        "1 prstohvat mljeveni čili na vrh noža",
+        "0.5 kom. mahuna vanilije",
+        "500 ml mlijeko 2 šalice",
+        "2 jušna žlica voda hladna, za razmućivanje kakaa"
+      ],
+      "replacement_ingredients": [
+        "30 ml tamnog gorkog kakaa",
+        "10–15 ml smeđeg šećera",
+        "1 prstohvat cimeta",
+        "1 prstohvat đumbira",
+        "1 prstohvat mljevenog čilija (na vrh noža)",
+        "0,5 mahune vanilije",
+        "500 ml mlijeka",
+        "30 ml hladne vode za razmućivanje kakaa"
+      ],
+      "status": "ingredient_copyedit_only",
+      "source_url": "https://pl.wikibooks.org/wiki/Ksi%C4%85%C5%BCka_kucharska/Kakao_korzenne",
+      "license": "CC-BY-SA-4.0"
+    },
+    {
+      "source_id": "orc:plwb:11846",
+      "original_ingredients": [
+        "25 g svježi kvasac ili 2 čajne žličice suhog kvasca",
+        "1 jušna žlica šećer",
+        "1 prstohvat sol",
+        "250 ml voda topla",
+        "480 g pšenično brašno tip 450–500"
+      ],
+      "replacement_ingredients": [
+        "25 g svježeg kvasca ili 10 ml suhog kvasca",
+        "15 ml šećera",
+        "1 prstohvat soli",
+        "250 ml tople vode",
+        "480 g pšeničnog brašna tipa 450–500"
+      ],
+      "status": "ingredient_copyedit_only",
+      "source_url": "https://pl.wikibooks.org/wiki/Ksi%C4%85%C5%BCka_kucharska/Pizza_-_ciasto",
+      "license": "CC-BY-SA-4.0"
+    },
+    {
+      "source_id": "orc:plwb:12169",
+      "original_ingredients": [
+        "1 kg kiseli kupus",
+        "1 kg krumpir",
+        "4 kom. luk",
+        "200 g dimljena slanina",
+        "50 g bijela slanina (špek)",
+        "po ukusu sol",
+        "po ukusu papar"
+      ],
+      "replacement_ingredients": [
+        "1 kg kiselog kupusa",
+        "1 kg krumpira",
+        "4 glavice luka",
+        "200 g dimljene slanine",
+        "50 g bijele slanine (špeka)",
+        "sol po ukusu",
+        "papar po ukusu"
+      ],
+      "status": "ingredient_copyedit_only",
+      "source_url": "https://pl.wikibooks.org/wiki/Ksi%C4%85%C5%BCka_kucharska/Ciapkapusta",
+      "license": "CC-BY-SA-4.0"
+    },
+    {
+      "source_id": "orc:plwb:12539",
+      "original_ingredients": [
+        "500 g svinjski file",
+        "1 jušna žlica maslac",
+        "5 jušna žlica suho bijelo vino",
+        "125 ml slatko vrhnje 30 %",
+        "1 jušna žlica svježe začinsko bilje (mažuran, timijan) nasjeckano",
+        "125 g sir camembert bez kore",
+        "1.5 jušna žlica dijonski senf",
+        "po ukusu crni papar svježe mljeven"
+      ],
+      "replacement_ingredients": [
+        "500 g svinjskog filea",
+        "15 ml maslaca",
+        "75 ml suhog bijelog vina",
+        "125 ml slatkog vrhnja (30 % masti)",
+        "15 ml nasjeckanog svježeg začinskog bilja (mažuran, timijan)",
+        "125 g sira camembert bez kore",
+        "22,5 ml dijonskog senfa",
+        "svježe mljeveni crni papar po ukusu"
+      ],
+      "status": "ingredient_copyedit_only",
+      "source_url": "https://pl.wikibooks.org/wiki/Ksi%C4%85%C5%BCka_kucharska/Pol%C4%99dwica_z_sosem_musztardowo-serowym",
+      "license": "CC-BY-SA-4.0"
     }
   ]
 }
