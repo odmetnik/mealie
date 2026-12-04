@@ -375,6 +375,156 @@
       "status": "ingredient_copyedit_only",
       "source_url": "https://pl.wikibooks.org/wiki/Ksi%C4%85%C5%BCka_kucharska/Pol%C4%99dwica_z_sosem_musztardowo-serowym",
       "license": "CC-BY-SA-4.0"
+    },
+    {
+      "source_id": "orc:plwb:13055",
+      "original_ingredients": [
+        "6 kom. krumpir srednje veličine (oko 800 g)",
+        "1 kom. luk",
+        "1 kom. jaje",
+        "4.5 jušna žlica pšenično brašno",
+        "1 čajna žličica sol",
+        "4 jušna žlica biljno ulje ili mast za prženje"
+      ],
+      "replacement_ingredients": [
+        "6 krumpira srednje veličine (oko 800 g)",
+        "1 glavica luka",
+        "1 jaje",
+        "67,5 ml pšeničnog brašna",
+        "5 ml soli",
+        "60 ml biljnog ulja ili masti za prženje"
+      ],
+      "status": "ingredient_copyedit_only",
+      "source_url": "https://pl.wikibooks.org/wiki/Ksi%C4%85%C5%BCka_kucharska/Placki_ziemniaczane",
+      "license": "CC-BY-SA-4.0"
+    },
+    {
+      "source_id": "orc:plwb:13135",
+      "original_ingredients": [
+        "500 g mrkva",
+        "800 ml temeljac",
+        "150 ml kiselo vrhnje",
+        "4 jušna žlica maslac",
+        "2 kom. luk",
+        "1 češanj češnjak češanj",
+        "1 kom. jabuka",
+        "2 jušna žlica pšenično brašno",
+        "1 jušna žlica vlasac nasjeckan",
+        "2 čajna žličica đumbir",
+        "1 jušna žlica curry",
+        "1 kom. žumanjak za razmućivanje s vrhnjem",
+        "po ukusu sol"
+      ],
+      "replacement_ingredients": [
+        "500 g mrkve",
+        "800 ml temeljca",
+        "150 ml kiselog vrhnja",
+        "60 ml maslaca",
+        "2 glavice luka",
+        "1 češanj češnjaka",
+        "1 jabuka",
+        "30 ml pšeničnog brašna",
+        "15 ml nasjeckanog vlasca",
+        "10 ml đumbira",
+        "15 ml curryja",
+        "1 žumanjak za razmućivanje s vrhnjem",
+        "sol po ukusu"
+      ],
+      "status": "ingredient_copyedit_only",
+      "source_url": "https://pl.wikibooks.org/wiki/Ksi%C4%85%C5%BCka_kucharska/Zupa_marchwiowa_z_curry",
+      "license": "CC-BY-SA-4.0"
+    },
+    {
+      "source_id": "orc:plwb:13273",
+      "original_ingredients": [
+        "24 kom. vinogradski puževi prethodno obrađeni, zajedno s kućicama",
+        "175 g maslac mekan",
+        "15 g peršin",
+        "8 g češnjak",
+        "8 g sol",
+        "15 g ljutika",
+        "po ukusu crni papar"
+      ],
+      "replacement_ingredients": [
+        "24 prethodno obrađena vinogradska puža s kućicama",
+        "175 g mekanog maslaca",
+        "15 g peršina",
+        "8 g češnjaka",
+        "8 g soli",
+        "15 g ljutike",
+        "crni papar po ukusu"
+      ],
+      "status": "ingredient_copyedit_only",
+      "source_url": "https://pl.wikibooks.org/wiki/Ksi%C4%85%C5%BCka_kucharska/%C5%9Alimaki_po_burgundzku",
+      "license": "CC-BY-SA-4.0"
+    },
+    {
+      "source_id": "orc:plwb:13400",
+      "original_ingredients": [
+        "1250 ml povrtni temeljac 5 šalica, vruć",
+        "6 kom. krumpir komadi",
+        "0.5 vezica mladi luk pola svežnja",
+        "0.5 vezica peršin pola svežnja",
+        "0.5 vezica vlasac pola svežnja",
+        "100 g dimljena slanina narezana na kocke",
+        "1 jušna žlica biljni margarin za pirjanje zelenila",
+        "1 jušna žlica pšenično brašno za zgušnjavanje juhe",
+        "1 kom. limun komad, iscijeđeni sok",
+        "4 jušna žlica kiselo vrhnje za zgušnjavanje juhe",
+        "po ukusu sol",
+        "po ukusu papar",
+        "po ukusu svježi kopar za posipanje prije posluživanja"
+      ],
+      "replacement_ingredients": [
+        "1250 ml vrućeg povrtnog temeljca",
+        "6 krumpira",
+        "0,5 vezice mladog luka",
+        "0,5 vezice peršina",
+        "0,5 vezice vlasca",
+        "100 g dimljene slanine narezane na kockice",
+        "15 ml biljnog margarina za pirjanje zelenila",
+        "15 ml pšeničnog brašna za zgušnjavanje juhe",
+        "sok 1 limuna",
+        "60 ml kiselog vrhnja za zgušnjavanje juhe",
+        "sol po ukusu",
+        "papar po ukusu",
+        "svježi kopar za posipanje prije posluživanja"
+      ],
+      "status": "ingredient_copyedit_only",
+      "source_url": "https://pl.wikibooks.org/wiki/Ksi%C4%85%C5%BCka_kucharska/Zupa_zielona",
+      "license": "CC-BY-SA-4.0"
+    },
+    {
+      "source_id": "orc:plwb:13604",
+      "original_ingredients": [
+        "400 g file bakalara",
+        "0.5 čajna žličica maslac",
+        "po ukusu limunov sok",
+        "po ukusu krušne mrvice",
+        "po ukusu sol",
+        "po ukusu papar",
+        "150 g lješnjaci",
+        "250 ml mlijeko",
+        "50 g naribani tvrdi sir",
+        "2 jušna žlica liker od višanja",
+        "po ukusu muškatni oraščić"
+      ],
+      "replacement_ingredients": [
+        "400 g fileta bakalara",
+        "2,5 ml maslaca",
+        "limunov sok po ukusu",
+        "krušne mrvice po ukusu",
+        "sol po ukusu",
+        "papar po ukusu",
+        "150 g lješnjaka",
+        "250 ml mlijeka",
+        "50 g naribanog tvrdog sira",
+        "30 ml likera od višanja",
+        "muškatni oraščić po ukusu"
+      ],
+      "status": "ingredient_copyedit_only",
+      "source_url": "https://pl.wikibooks.org/wiki/Ksi%C4%85%C5%BCka_kucharska/Dorsz_w_sosie_orzechowym",
+      "license": "CC-BY-SA-4.0"
     }
   ]
 }
