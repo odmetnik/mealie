@@ -525,6 +525,104 @@
       "status": "ingredient_copyedit_only",
       "source_url": "https://pl.wikibooks.org/wiki/Ksi%C4%85%C5%BCka_kucharska/Dorsz_w_sosie_orzechowym",
       "license": "CC-BY-SA-4.0"
+    },
+    {
+      "source_id": "orc:plwb:13742",
+      "original_ingredients": [
+        "2 kom. mrkva komada",
+        "1 kom. korijen peršina komad",
+        "1 kom. korijen celera mali komad ili dio korijena",
+        "1 kom. poriluk komad",
+        "5 kom. suhe gljive komada (nekoliko gljiva)",
+        "1 l kvas za žurek",
+        "2 češanj češnjak češnjevi",
+        "4 kom. krumpir komada",
+        "po ukusu sol",
+        "1 l voda za kuhanje temeljca od povrća i gljiva"
+      ],
+      "replacement_ingredients": [
+        "2 mrkve",
+        "1 korijen peršina",
+        "1 mali komad korijena celera",
+        "1 poriluk",
+        "5 suhih gljiva",
+        "1 l kvasa za žurek",
+        "2 češnja češnjaka",
+        "4 krumpira",
+        "sol po ukusu",
+        "1 l vode za kuhanje temeljca od povrća i gljiva"
+      ],
+      "status": "ingredient_copyedit_only",
+      "source_url": "https://pl.wikibooks.org/wiki/Ksi%C4%85%C5%BCka_kucharska/%C5%BBur_postny",
+      "license": "CC-BY-SA-4.0"
+    },
+    {
+      "source_id": "orc:plwb:13745",
+      "original_ingredients": [
+        "400 g šampinjoni",
+        "1 kom. mrkva",
+        "200 g brokula",
+        "1 kom. luk",
+        "1.5 l povrtni temeljac 6 šalica",
+        "125 ml kiselo vrhnje pola šalice",
+        "100 g tjestenina",
+        "1 prstohvat timijan",
+        "po ukusu muškatni oraščić",
+        "po ukusu limunov sok",
+        "2 jušna žlica maslac za prženje",
+        "po ukusu sol",
+        "po ukusu papar"
+      ],
+      "replacement_ingredients": [
+        "400 g šampinjona",
+        "1 mrkva",
+        "200 g brokule",
+        "1 luk",
+        "1,5 l povrtnog temeljca",
+        "125 ml kiselog vrhnja",
+        "100 g tjestenine",
+        "1 prstohvat timijana",
+        "muškatni oraščić po ukusu",
+        "limunov sok po ukusu",
+        "30 ml maslaca za prženje",
+        "sol po ukusu",
+        "papar po ukusu"
+      ],
+      "status": "ingredient_copyedit_only",
+      "source_url": "https://pl.wikibooks.org/wiki/Ksi%C4%85%C5%BCka_kucharska/Wykwintna_zupa_pieczarkowa",
+      "license": "CC-BY-SA-4.0"
+    },
+    {
+      "source_id": "orc:plwb:13747",
+      "original_ingredients": [
+        "1 kom. kineski kupus mala glavica",
+        "100 g šampinjoni",
+        "150 g krumpir",
+        "1 kom. luk",
+        "125 ml kiselo vrhnje gusto, pola šalice",
+        "750 ml temeljac 3 šalice instant temeljca",
+        "1 jušna žlica biljno ulje",
+        "po ukusu sol",
+        "po ukusu papar",
+        "po ukusu mažuran",
+        "po ukusu peršin nasjeckan"
+      ],
+      "replacement_ingredients": [
+        "1 mala glavica kineskog kupusa",
+        "100 g šampinjona",
+        "150 g krumpira",
+        "1 luk",
+        "125 ml gustog kiselog vrhnja",
+        "750 ml instant temeljca",
+        "15 ml biljnog ulja",
+        "sol po ukusu",
+        "papar po ukusu",
+        "mažuran po ukusu",
+        "nasjeckani peršin po ukusu"
+      ],
+      "status": "ingredient_copyedit_only",
+      "source_url": "https://pl.wikibooks.org/wiki/Ksi%C4%85%C5%BCka_kucharska/Zupa_z_kapusty_peki%C5%84skiej",
+      "license": "CC-BY-SA-4.0"
     }
   ]
 }
